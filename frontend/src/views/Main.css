@@ -1,0 +1,98 @@
+.Main {
+    width: 100%;
+    min-height: calc(100vh - 50px - 50px);
+    background-color: white;
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+
+
+}
+
+
+.add-product-btn {
+    position: fixed;
+    height: 50px;
+    width: 200px;
+    top: 50px;
+    left: 0px;
+    border: solid 1px rgb(227, 174, 110);
+    background-color: rgb(250, 194, 125);
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.add-product-btn:hover {
+    background-color: rgb(227, 174, 110);
+}
+
+.add-product-form {
+    position: absolute;
+    height: 200px;
+    width: 200px;
+    background-color: rgb(227, 174, 110) ;
+    top: 100px;
+    left: 0px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 15px;
+    border-radius: 3px;
+}
+
+.add-product-form input, button {
+    border-radius: 3px;
+    border: none;
+    text-align: center;
+}
+
+.add-product-form button {
+    cursor: pointer;
+    background-color: white;
+}
+
+.add-product-form button:hover {
+    background-color: rgb(250, 194, 125);
+}
+
+
+
+
+@media only screen and (width < 790px) and (width > 700px) {
+    .Main {
+        width: 100%;
+        min-height: calc(100vh - 50px - 50px);
+        background-color: white;
+        padding: 20px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+    
+    
+    }
+    
+    
+    .add-product-form {
+        width: 130px;
+    }
+
+    .add-product-btn {
+        width: 130px;
+    }
+}
+
+
+@media (width < 700px) {
+    .Main {
+        width: 100%;
+        min-height: calc(100vh - 50px - 50px);
+        background-color: white;
+        padding: 20px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    
+    
+    }
+}
